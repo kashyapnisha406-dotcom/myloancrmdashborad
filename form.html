@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Lead</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7fe; /* Dashboard jaisa light background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .form-card {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #333;
+            font-size: 22px;
+            border-bottom: 2px solid #ffb703;
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 25px;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: #555;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box; /* Isse width fix rahegi */
+            font-size: 14px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus, select:focus {
+            border-color: #ffb703;
+            box-shadow: 0 0 5px rgba(255, 183, 3, 0.3);
+        }
+
+        .save-btn {
+            width: 100%;
+            background-color: #ffb703; /* Dashboard ka yellow color */
+            color: #000;
+            border: none;
+            padding: 14px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .save-btn:hover {
+            background-color: #fb8500;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-card">
+    <h2>Create New Lead</h2>
+    
+    <form>
+        <div class="input-group">
+            <label>Applicant Name</label>
+            <input type="text" placeholder="Enter full name " required >
+        </div>
+
+        <div class="input-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="+91 00000 00000">
+        </div>
+
+        <div class="input-group">
+    <label>Loan Type</label>
+    <select required> <option value="">Select Type</option>
+        <option>Gold Loan</option>
+        <option>Personal Loan</option>
+        <option>Business Loan</option>
+    </select>
+</div>
+
+<div class="input-group">
+    <label>Loan Amount (₹)</label>
+    <input type="number" placeholder="e.g. 500000" required> </div>
+
+        <button type="submit" class="save-btn">Save Lead</button>
+    </form>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="js.js"></script>
+</body>
+</html>
