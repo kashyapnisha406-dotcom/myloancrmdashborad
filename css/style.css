@@ -64,3 +64,27 @@ Dashboard Specific Styles
     left: -6px;
     top: 5px;
 }
+
+.addbutton
+{
+    padding: 0px ;
+    margin: 0px;
+}
+.addbutton a
+{
+    padding: 9px 18px;
+    margin: 18px;
+    background-color: #ecab1f;
+    color: #000000;
+    border-radius: 40px;
+    text-decoration: none;
+}
+
+
+
+
+
+.progress-bar {
+    background-color: #28a745 !important; /* Proper Finance Green */
+    border-radius: 10px;
+}

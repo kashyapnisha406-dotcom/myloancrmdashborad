@@ -46,3 +46,40 @@ if (leadForm) {
         });
     });
 }
+
+document.getElementById('leadForm').addEventListener('submit', function(e) {
+    e.preventDefault(); // Page refresh hone se rokta hai
+
+    // 1. Data collect karna
+    const name = document.getElementById('applicantName').value;
+    const phone = document.getElementById('phoneNumber').value;
+    const type = document.getElementById('loanType').value;
+    const amount = document.getElementById('loanAmount').value;
+
+    // 2. Data ko ek object mein save karna (Aap ise console par dekh sakti hain)
+    const newLead = {
+        name: name,
+        phone: phone,
+        type: type,
+        amount: amount,
+        status: 'New Applied'
+    };
+
+    console.log("New Lead Captured:", newLead);
+
+    // 3. SweetAlert2 Success Message
+    Swal.fire({
+        title: 'Success!',
+        text: 'Lead Saved Successfully',
+        icon: 'success',
+        confirmButtonColor: '#ffb703'
+    });
+
+    // 4. Form Reset karna
+    this.reset();
+});
+
+
+
+
+

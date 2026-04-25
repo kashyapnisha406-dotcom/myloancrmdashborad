@@ -6,80 +6,95 @@
     <title>Create New Lead</title>
     <style>
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f4f7fe; /* Dashboard jaisa light background */
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-        }
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7fe; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
 
-        .form-card {
-            background: white;
-            padding: 30px;
-            border-radius: 16px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
-            width: 100%;
-            max-width: 400px;
-        }
+.form-card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    width: 100%;
+    max-width: 400px;
+}
 
-        h2 {
-            margin-top: 0;
-            color: #333;
-            font-size: 22px;
-            border-bottom: 2px solid #ffb703;
-            display: inline-block;
-            padding-bottom: 5px;
-            margin-bottom: 25px;
-        }
+h2 {
+    margin-top: 0;
+    color: #333;
+    font-size: 22px;
+    border-bottom: 3px solid #ffb703; /* Thoda bold border */
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 25px;
+}
 
-        .input-group {
-            margin-bottom: 15px;
-        }
+.input-group {
+    margin-bottom: 18px; /* Thoda gap badhaya hai */
+    text-align: left;
+}
 
-        label {
-            display: block;
-            font-size: 14px;
-            font-weight: 600;
-            margin-bottom: 6px;
-            color: #555;
-        }
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #666;
+    text-transform: uppercase; /* Professional look ke liye */
+    letter-spacing: 0.5px;
+}
 
-        input, select {
-            width: 100%;
-            padding: 12px;
-            border: 1px solid #ddd;
-            border-radius: 8px;
-            box-sizing: border-box; /* Isse width fix rahegi */
-            font-size: 14px;
-            outline: none;
-            transition: 0.3s;
-        }
+/* IDs par CSS lagane ki zarurat nahi, 
+   lekin input aur select ko common style diya hai */
+input, select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-sizing: border-box; 
+    font-size: 14px;
+    color: #333;
+    outline: none;
+    transition: all 0.3s ease;
+    background-color: #fafafa;
+}
 
-        input:focus, select:focus {
-            border-color: #ffb703;
-            box-shadow: 0 0 5px rgba(255, 183, 3, 0.3);
-        }
+input:focus, select:focus {
+    border-color: #ffb703;
+    background-color: #fff;
+    box-shadow: 0 0 8px rgba(255, 183, 3, 0.2);
+}
 
-        .save-btn {
-            width: 100%;
-            background-color: #ffb703; /* Dashboard ka yellow color */
-            color: #000;
-            border: none;
-            padding: 14px;
-            border-radius: 8px;
-            font-weight: bold;
-            font-size: 16px;
-            cursor: pointer;
-            margin-top: 10px;
-            transition: 0.3s;
-        }
+.save-btn {
+    width: 100%;
+    background-color: #ffb703; 
+    color: #000;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 183, 3, 0.3);
+}
 
-        .save-btn:hover {
-            background-color: #fb8500;
-            transform: translateY(-2px);
-        }
+.save-btn:hover {
+    background-color: #fb8500;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 183, 3, 0.4);
+}
+
+/* Error highlighting ke liye choti si class */
+input:invalid:focus {
+    border-color: #ff4d4d;
+}
     </style>
 </head>
 <body>
